@@ -1,0 +1,54 @@
+date: 2018-01-06
+exp: 2018-02-16
+underlying: 175.0, long: 195.0, short: 185.0
+position entry cost is 130.0, total: 100130.0
+hedging with 3500.0, pre hedged: 100130.0
+post hedged: 96630.0
+21 dte, exiting position
+position exit cost is -72.0, total: 96558.0
+hedging with 3430.2, pre hedged: 96558.0
+post hedged: 99988.2
+
+date: 2018-01-20
+exp: 2018-03-02
+underlying: 178.46, long: 200.0, short: 187.5
+position entry cost is 163.99999999999997, total: 100152.2
+hedging with 3569.2000000000003, pre hedged: 100152.2
+post hedged: 96583.0
+21 dte, exiting position
+position exit cost is -12.0, total: 96571.0
+hedging with 3128.2, pre hedged: 96571.0
+post hedged: 99699.2
+
+date: 2018-02-04
+exp: 2018-03-23
+underlying: 156.49, long: 182.5, short: 167.5
+position entry cost is 176.0, total: 99875.2
+hedging with 3129.8, pre hedged: 99875.2
+post hedged: 96745.4
+21 dte, exiting position
+position exit cost is -878.0, total: 95867.4
+hedging with 3524.2000000000003, pre hedged: 95867.4
+post hedged: 99391.59999999999
+
+date: 2018-02-22
+exp: 2018-04-06
+underlying: 172.5, long: 190.0, short: 180.0
+position entry cost is 142.99999999999997, total: 99534.59999999999
+hedging with 3450.0, pre hedged: 99534.59999999999
+post hedged: 96084.59999999999
+21 dte, exiting position
+position exit cost is -209.0, total: 95875.59999999999
+hedging with 3560.4, pre hedged: 95875.59999999999
+post hedged: 99435.99999999999
+
+date: 2018-03-10
+exp: 2018-04-20
+underlying: 179.98, long: 195.0, short: 190.0
+position entry cost is 58.0, total: 99493.99999999999
+hedging with 3599.6, pre hedged: 99493.99999999999
+post hedged: 95894.39999999998
+21 dte, exiting position
+position exit cost is -6.0, total: 95888.39999999998
+hedging with 3330.0, pre hedged: 95888.39999999998
+post hedged: 99218.39999999998
